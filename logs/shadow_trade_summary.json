@@ -1,0 +1,94 @@
+{
+  "total_trades": 8,
+  "wins": 0,
+  "losses": 8,
+  "flat": 0,
+  "win_rate": 0.0,
+  "loss_rate": 1.0,
+  "take_profit_rate": 0.0,
+  "stop_loss_rate": 1.0,
+  "pnl_pct": {
+    "mean": -0.002874999999999988,
+    "median": -0.003,
+    "sum": -0.022999999999999902,
+    "min": -0.003,
+    "max": -0.0024999999999999
+  },
+  "pnl_abs": {
+    "mean": -0.2696278750000012,
+    "median": -0.2815530000000024,
+    "sum": -2.1570230000000095,
+    "min": -0.2815530000000024,
+    "max": -0.2320924999999931
+  },
+  "holding_bars": {
+    "mean": 80.5,
+    "median": 96.0,
+    "min": 16.0,
+    "max": 96.0
+  },
+  "side_counts": {
+    "long": 8
+  },
+  "strategy_counts": {
+    "trend_follow_long": 6,
+    "range_reversion": 2
+  },
+  "exit_reason_counts": {
+    "stop_loss": 8
+  },
+  "strategy_summary": [
+    {
+      "strategy_name": "range_reversion",
+      "trades": 2,
+      "win_rate": 0.0,
+      "avg_pnl_pct": -0.00249999999999995,
+      "median_pnl_pct": -0.00249999999999995,
+      "total_pnl_pct": -0.0049999999999999,
+      "avg_holding_bars": 34.0
+    },
+    {
+      "strategy_name": "trend_follow_long",
+      "trades": 6,
+      "win_rate": 0.0,
+      "avg_pnl_pct": -0.0030000000000000005,
+      "median_pnl_pct": -0.003,
+      "total_pnl_pct": -0.018000000000000002,
+      "avg_holding_bars": 96.0
+    }
+  ],
+  "best_trade": {
+    "side": "long",
+    "strategy_name": "range_reversion",
+    "entry_price": 92.837,
+    "exit_price": 92.6049075,
+    "stop_price": 92.6049075,
+    "take_profit_price": 93.18513875,
+    "risk_fraction": 0.0030274809839207,
+    "opened_at_ts": 1360876500000000000,
+    "closed_at_ts": 1360892100000000000,
+    "opened_bar_count": 4000,
+    "closed_bar_count": 4052,
+    "exit_reason": "stop_loss",
+    "pnl_abs": -0.2320924999999931,
+    "pnl_pct": -0.0024999999999999,
+    "holding_bars": 52
+  },
+  "worst_trade": {
+    "side": "long",
+    "strategy_name": "trend_follow_long",
+    "entry_price": 93.851,
+    "exit_price": 93.569447,
+    "stop_price": 93.569447,
+    "take_profit_price": 94.414106,
+    "risk_fraction": 0.0034070836849021,
+    "opened_at_ts": 1360126500000000000,
+    "closed_at_ts": 1360155300000000000,
+    "opened_bar_count": 1500,
+    "closed_bar_count": 1596,
+    "exit_reason": "stop_loss",
+    "pnl_abs": -0.2815530000000024,
+    "pnl_pct": -0.003,
+    "holding_bars": 96
+  }
+}

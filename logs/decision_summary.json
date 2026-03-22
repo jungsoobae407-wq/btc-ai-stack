@@ -1,0 +1,70 @@
+{
+  "total_rows": 31,
+  "decision_approved_count": 4,
+  "execution_approved_count": 4,
+  "decision_approved_rate": 0.12903225806451613,
+  "execution_approved_rate": 0.12903225806451613,
+  "observation_confidence": {
+    "mean": 0.5445156779575286,
+    "median": 0.5451471218279373,
+    "min": 0.3746350343818745,
+    "max": 0.6421653513611334
+  },
+  "risk_fraction": {
+    "mean_all": 0.0004052198680518516,
+    "mean_approved_only": 0.00314045397740185,
+    "max": 0.0034070836849021
+  },
+  "alignment_score": {
+    "mean": 0.7290322580645163,
+    "median": 0.78,
+    "min": 0.3,
+    "max": 0.78
+  },
+  "selected_strategy_counts": {
+    "range_reversion": 27,
+    "wait": 3,
+    "trend_follow_long": 1
+  },
+  "final_strategy_counts": {
+    "wait": 27,
+    "range_reversion": 3,
+    "trend_follow_long": 1
+  },
+  "composite_regime_counts": {
+    "sideways": 27,
+    "mixed": 3,
+    "bull": 1
+  },
+  "composite_bias_counts": {
+    "neutral": 30,
+    "long": 1
+  },
+  "block_reason_counts": {
+    "strategy_not_approved": 27,
+    "risk_flags_present": 3
+  },
+  "risk_flag_counts": {
+    "top_down_conflict": 3
+  },
+  "preferred_setup_counts": {
+    "range_reversion": 27,
+    "liquidity_sweep_reversal": 27,
+    "wait": 3,
+    "small_probe": 3,
+    "trend_follow_long": 1,
+    "pullback_long": 1
+  },
+  "approved_confidence_stats": {
+    "count": 4,
+    "mean": 0.604523854705826,
+    "min": 0.5647136515319069,
+    "max": 0.6421653513611334
+  },
+  "blocked_confidence_stats": {
+    "count": 27,
+    "mean": 0.5356255776985217,
+    "min": 0.3746350343818745,
+    "max": 0.5982612063192658
+  }
+}
