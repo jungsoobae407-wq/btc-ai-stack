@@ -1,1 +1,0 @@
-side,strategy_name,entry_price,exit_price,stop_price,take_profit_price,risk_fraction,opened_at_ts,closed_at_ts,opened_bar_count,closed_bar_count,exit_reason,pnl_abs,pnl_pct,holding_bars
